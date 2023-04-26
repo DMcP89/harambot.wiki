@@ -1,5 +1,3 @@
-# Prerequisites
-
 In order to properly configure your bot you will need the following:
 
 * Discord API Token
