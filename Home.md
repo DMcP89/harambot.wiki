@@ -1,1 +1,3 @@
-Welcome to the harambot wiki!
+# Welcome to the harambot wiki!
+
+## Getting Started
