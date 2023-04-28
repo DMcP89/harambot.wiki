@@ -5,7 +5,7 @@
 ## Running your own instance of harambot
 You can follow the guides below to setup your own instance of harambot.
 1. [Prerequisites](./Prerequisites.md)
-2. Running harambot
-3. Configuration
+2. [Running harambot](./Running-Harambot.md)
+3. [Configuration](./Configuration.md)
 
 ## Usage
