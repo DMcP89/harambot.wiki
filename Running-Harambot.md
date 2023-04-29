@@ -31,7 +31,6 @@ To run harambot locally you will need to have the following environment variable
         -e YAHOO_KEY=$YAHOO_KEY \
         -e YAHOO_SECRET=$YAHOO_SECRET \
         -e DATABASE_URL=$DATABASE_URL \
-        -e RUN_MIGRATIONS=$RUN_MIGRATIONS \
         --rm dmcp89/harambot
 
 
