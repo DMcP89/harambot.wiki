@@ -1,6 +1,6 @@
 # Running harambot locally
 
-## Evaluate the project
+## Set environment variables
 To run harambot locally you will need to have the following environment variables set:
    ```
    export DISCORD_TOKEN='[YOUR DISCORD TOKEN]'
