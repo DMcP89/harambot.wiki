@@ -62,7 +62,9 @@ The harambot repository contains a docker-compose file that can be used to run t
 
 # Running in the cloud 
 Harambot supports the following cloud providers:
+- [Render](#Render)
 - [Heroku](#Heroku)
+
 
 ## Render
 
