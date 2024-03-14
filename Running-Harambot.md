@@ -63,7 +63,6 @@ The harambot repository contains a docker-compose file that can be used to run t
 # Running in the cloud 
 Harambot supports the following cloud providers:
 - [Render](#Render)
-- [Heroku](#Heroku)
 
 
 ## Render
@@ -71,19 +70,6 @@ Harambot supports the following cloud providers:
 [![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/DMcP89/harambot)
 
 Click the button and fill out the form with your discord token and yahoo api client key and and secret.
-
-## Heroku
-
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/DMcP89/harambot)
-
-Click the button and fill out the form with your discord token and yahoo api client key and and secret.
-
-![heroku-deployment](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/heroku-deployment.png)
-
-Once the deployment is complete enable the dyno
-
-![heroku-dyno](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/heroku-dyno.png)
-
 
 
 # Next steps
