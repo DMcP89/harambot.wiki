@@ -7,6 +7,7 @@ To run harambot locally you will need to have the following environment variable
    export YAHOO_KEY='[YOUR YAHOO API CLIENT ID]'
    export YAHOO_SECRET='[YOUR YAHOO API CLIENT SECRET]'
    export DATABASE_URL='[YOUR DATABASE URL]'
+   export HARAMBOT_KEY='[YOUR ENCRYPTION KEY]' # A URL-safe base64-encoded 32-byte key
    ```
 
 ## Running from PyPi
@@ -31,6 +32,7 @@ To run harambot locally you will need to have the following environment variable
         -e YAHOO_KEY=$YAHOO_KEY \
         -e YAHOO_SECRET=$YAHOO_SECRET \
         -e DATABASE_URL=$DATABASE_URL \
+        -e HARAMBOT_KEY=$HARAMBOT_KEY \
         --rm dmcp89/harambot
 
 

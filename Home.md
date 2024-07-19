@@ -1,10 +1,8 @@
 # Welcome to the harambot wiki!
 
-![Python](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Build](https://img.shields.io/github/actions/workflow/status/DMcP89/harambot/pytest.yml?branch=main) ![Version](https://img.shields.io/badge/version-0.3.3--Beta-red)
+![Python](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Build](https://img.shields.io/github/actions/workflow/status/DMcP89/harambot/pytest.yml?branch=main) ![Version](https://img.shields.io/badge/version-0.4.0--Beta-red)
 
-
-
-A Yahoo Fantasy sports bot for Discord.
+[![Discord](https://img.shields.io/badge/Add_Harambot_To_Your_Server-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](http://harambot.io)
 
 ## Running your own instance of harambot
 You can follow the guides below to setup your own instance of harambot.
@@ -14,7 +12,7 @@ You can follow the guides below to setup your own instance of harambot.
 
 ## Usage
 
-### Commands
+## Commands
     /ping                           - Gives the latency of harambot
     /RIP                            - Pay respects
     /standings                      - Returns the current standings of the current league
@@ -24,34 +22,39 @@ You can follow the guides below to setup your own instance of harambot.
     /matchups                       - Returns the current weeks matchups
     /waiver                         - Returns the waiver wire tranasactions from the previous 24 hours
     /configure                      - Configure the bot for your guild
+    /reports                        - Set what channel transaction reports should be sent to.
 
 ### Command Examples
 
-    $stats Rashaad Penny
+    /stats Rashaad Penny
 
 ![player-details](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/player_details.PNG)
 
 
-    $roster Lamb Chop's Play-Along
+    /roster Lamb Chop's Play-Along
 
 ![roster](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/roster.PNG)
 
 
-    $standings
+    /standings
 
 ![standings](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/standings.PNG)
 
 
-    $matchups
+    /matchups
 
 ![matchups](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/matchups.PNG)
 
 
-    $trade
+    /trade
 
 ![trade](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/trade.PNG)
 
 
-    $RIP "My Season"
+    /RIP "My Season"
 
 ![rip](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/rip.PNG)
+
+    /configure
+
+    /reports
