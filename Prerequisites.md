@@ -1,3 +1,4 @@
+These prerequisites are only for running your own instance of harambot.     
 In order to properly configure your bot you will need the following:
 
 * Discord API Token
