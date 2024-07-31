@@ -55,6 +55,6 @@ You can follow the guides below to setup your own instance of harambot.
 
 ![rip](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/rip.PNG)
 
-    /configure
+    /waiver 7
 
-    /reports
+![waiver](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/waiver.PNG)
