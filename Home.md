@@ -9,6 +9,7 @@ You can follow the guides below to setup your own instance of harambot.
 1. [Prerequisites](https://github.com/DMcP89/harambot/wiki/Prerequisites)
 2. [Running harambot](https://github.com/DMcP89/harambot/wiki/Running-Harambot)
 3. [Configuration](https://github.com/DMcP89/harambot/wiki/Configuration)
+4. [Upgrade](https://github.com/DMcP89/harambot/wiki/Upgrading-Harambot)
 
 ## Usage
 
@@ -20,7 +21,7 @@ You can follow the guides below to setup your own instance of harambot.
     /stats "Player Name"            - Returns the details of the given player
     /trade                          - Create poll for latest trade for league approval
     /matchups                       - Returns the current weeks matchups
-    /waiver                         - Returns the waiver wire tranasactions from the previous 24 hours
+    /waiver days                    - Returns the waiver wire tranasactions from the previous number of days 
     /configure                      - Configure the bot for your guild
     /reports                        - Set what channel transaction reports should be sent to.
 
@@ -54,6 +55,7 @@ You can follow the guides below to setup your own instance of harambot.
     /RIP "My Season"
 
 ![rip](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/rip.PNG)
+
 
     /waiver 7
 
