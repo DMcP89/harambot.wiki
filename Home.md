@@ -59,4 +59,4 @@ You can follow the guides below to setup your own instance of harambot.
 
     /waiver 7
 
-![waiver](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/waiver.PNG)
+![waiver](https://raw.githubusercontent.com/DMcP89/harambot/main/assests/waiver.png)
