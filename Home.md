@@ -1,6 +1,6 @@
 # Welcome to the harambot wiki!
 
-![Python](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Build](https://img.shields.io/github/actions/workflow/status/DMcP89/harambot/pytest.yml?branch=main) ![Version](https://img.shields.io/badge/version-0.4.0--Beta-red)
+![Python](https://img.shields.io/badge/python-3.8%20%7C%203.9%20%7C%203.10-blue) ![License](https://img.shields.io/badge/License-MIT-green) ![Build](https://img.shields.io/github/actions/workflow/status/DMcP89/harambot/unit-tests.yml?branch=main) ![Version](https://img.shields.io/badge/version-0.5.0--Beta-red)
 
 [![Discord](https://img.shields.io/badge/Add_Harambot_To_Your_Server-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](http://harambot.io)
 
@@ -24,6 +24,7 @@ You can follow the guides below to setup your own instance of harambot.
     /waiver days                    - Returns the waiver wire tranasactions from the previous number of days 
     /configure                      - Configure the bot for your guild
     /reports                        - Set what channel transaction reports should be sent to.
+    /league                         - Set what league the bot should use for commands.
 
 ### Command Examples
 
